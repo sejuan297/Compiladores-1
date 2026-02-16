@@ -2,7 +2,7 @@
 Módulo: Analizador Léxico Básico
 Autor: Juan Camilo Echavarría Sepúlveda
 Descripción: Implementación de un analizador léxico para el taller de compiladores
-Versión: 1.0
+
 
 Este módulo implementa un analizador léxico básico que reconoce:
 - Palabras reservadas: if, else, while
@@ -257,7 +257,7 @@ def main():
     print("\n" + "=" * 50)
     print("PRUEBA CON ERROR LÉXICO")
     print("=" * 50)
-    codigo_con_error = "if (x = @10) x = x + 1;"
+    codigo_con_error = "while (i = 0) i = i + 1;"
     print(f"Código con error: {codigo_con_error}")
     try:
         lexer.analizar_codigo(codigo_con_error)
